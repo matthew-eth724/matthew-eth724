@@ -1,9 +1,2 @@
-# About Me
-
-## Hi, 👋 I'm Matthew Ayakazi 
-
-###  
-
-**Facts**
-- I'm 15 years old 👦
-- i build cool stuff 
+# HI, I DON'T REALLY KNOW WHAT I'M DOING 
+###  I'M MATTHEW BTW, AND I'M 16, jsyk
